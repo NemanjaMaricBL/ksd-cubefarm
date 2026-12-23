@@ -1,1 +1,33 @@
-instructions
+Build a simple ToDo web app.
+
+Tech:
+- Vite + React + TypeScript
+- Plain CSS, no UI library
+- No backend: save tasks in the browser's localStorage
+
+Features:
+- Add a task by typing and pressing Enter or clicking "Add"
+- Mark a task as done or not done
+- Edit a task's text
+- Delete a task
+- Filter by All, Active and Completed
+- Show how many tasks are left
+- Tasks are still there after a page refresh
+
+Rules:
+- Ignore empty tasks and trim extra spaces
+- Show a friendly message when the list is empty
+- Must work on phone and desktop screens
+- Must be usable with the keyboard, with labels on inputs and buttons
+
+Quality:
+- Keep the code small and easy to read
+- Add Vitest tests for adding, completing, editing, deleting and filtering
+- Add npm scripts: dev, build, test
+- Add a short README explaining how to run it
+
+Done when:
+- npm run build and npm test both pass
+- Every feature above works in the browser
+
+Do not add logins, a database, due dates or any other extra features.
